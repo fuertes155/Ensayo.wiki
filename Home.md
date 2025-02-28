@@ -1,0 +1,1 @@
+Esta wiki contiene la documentación completa del sistema de control de acceso y gestión de seguridad. Aquí encontrarás información sobre su arquitectura, configuración, y uso.
